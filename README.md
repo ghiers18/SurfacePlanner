@@ -20,7 +20,7 @@ This is a monorepo for the Surface Planner project that contains both the POC (P
 
 1. Clone the repository
 2. Install dependencies for both apps:
-   - For POC: `cd poc && npm install`
+   - For POC: `cd poc && pnpm install`
    - For KMP App: Open in Android Studio or IntelliJ IDEA
 
 ## Contributing

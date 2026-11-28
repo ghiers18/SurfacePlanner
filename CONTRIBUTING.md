@@ -19,17 +19,17 @@ This is a monorepo containing two main applications:
 
 2. Install dependencies:
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. Start development server:
    ```bash
-   npm run dev
+   pnpm run dev
    ```
 
 4. Build for production:
    ```bash
-   npm run build
+   pnpm run build
    ```
 
 ### For KMP App (Mobile Application)
@@ -41,7 +41,7 @@ This is a monorepo containing two main applications:
 
 ### POC (Web Application)
 - Follow TypeScript best practices
-- Use Tailwind CSS for styling
+- Use Material UI (MUI) for styling
 - Write unit tests with Vitest
 - Follow React component structure conventions
 
@@ -56,7 +56,7 @@ This is a monorepo containing two main applications:
 ### POC Tests
 - Unit tests in `src/**/*test.tsx`
 - Integration tests where appropriate
-- Run with: `npm run test`
+- Run with: `pnpm run test`
 
 ### KMP App Tests
 - Unit tests in `composeApp/src/commonTest`
