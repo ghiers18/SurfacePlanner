@@ -1,0 +1,6 @@
+# All crawlers welcome, including AI/LLM crawlers (GPTBot, OAI-SearchBot,
+# ClaudeBot, PerplexityBot, Google-Extended) — covered by the wildcard below.
+User-agent: *
+Allow: /
+
+Sitemap: https://surfaceplanner.app/sitemap.xml

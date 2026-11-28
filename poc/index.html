@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SurfacePlanner - Stop losing days to the weather</title>
+    <meta
+      name="description"
+      content="SurfacePlanner helps court &amp; field surfacing contractors plan each day around live weather and surface dry-out time, so crews stop driving to jobs that aren't ready. Join the waitlist." />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#16140f" />
+    <link rel="canonical" href="https://surfaceplanner.app/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph (link previews on LinkedIn, Slack, iMessage, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SurfacePlanner" />
+    <meta property="og:title" content="SurfacePlanner - Stop losing days to the weather" />
+    <meta
+      property="og:description"
+      content="Plan each day around live weather and surface dry-out time, so crews stop driving to jobs that aren't ready." />
+    <meta property="og:url" content="https://surfaceplanner.app/" />
+    <meta property="og:image" content="https://surfaceplanner.app/og-image.png" />
+    <meta property="og:image:width" content="924" />
+    <meta property="og:image:height" content="540" />
+    <meta property="og:image:alt" content="SurfacePlanner: weather-smart job planning landing page" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SurfacePlanner - Stop losing days to the weather" />
+    <meta
+      name="twitter:description"
+      content="Plan each day around live weather and surface dry-out time, so crews stop driving to jobs that aren't ready." />
+    <meta name="twitter:image" content="https://surfaceplanner.app/og-image.png" />
+    <meta name="twitter:image:alt" content="SurfacePlanner: weather-smart job planning landing page" />
+
+    <!-- Structured data: who we are + what the product is -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://surfaceplanner.app/#organization",
+            "name": "SurfacePlanner",
+            "url": "https://surfaceplanner.app/",
+            "email": "hello@surfaceplanner.app",
+            "logo": "https://surfaceplanner.app/favicon.svg",
+            "description": "Weather-smart job planning for court & field surfacing contractors."
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "SurfacePlanner",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web, iOS, Android",
+            "url": "https://surfaceplanner.app/",
+            "publisher": { "@id": "https://surfaceplanner.app/#organization" },
+            "description": "SurfacePlanner helps court & field surfacing contractors plan each day around live weather, surface dry-out modeling, and crew location, so crews stop driving to jobs that aren't ready.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Early access waitlist"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/Main.tsx"></script>
+  </body>
+</html>

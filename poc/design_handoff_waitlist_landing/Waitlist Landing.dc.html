@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;700;800&family=Archivo:wght@600;700;800;900&family=Barlow:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;}
+  body{margin:0;}
+  ::placeholder{color:inherit;opacity:.45;}
+</style>
+</helmet>
+
+<div style="width:max-content;min-width:100%;min-height:100vh;box-sizing:border-box;padding:48px;background:#e4e1d8;display:flex;flex-direction:column;gap:14px;">
+
+  <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#6f6a5d;">Waitlist landing — 2 directions · FieldRoute (placeholder name)</div>
+
+  <div style="display:flex;gap:48px;align-items:flex-start;">
+
+    <!-- ================= DIRECTION A ================= -->
+    <div style="flex:none;width:1180px;display:flex;flex-direction:column;gap:14px;">
+      <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6f6a5d;">Direction A — Hi-Vis Industrial</div>
+
+      <div style="background:#16140f;border-radius:3px;box-shadow:0 2px 14px rgba(0,0,0,.16);overflow:hidden;font-family:Barlow, sans-serif;color:#f4efe3;">
+
+        <!-- nav -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 64px;border-bottom:1px solid #2c2920;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:36px;height:26px;border:2px solid #d3e63a;border-radius:2px;display:flex;align-items:center;justify-content:center;"><div style="width:2px;height:100%;background:#d3e63a;"></div></div>
+            <span style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;text-transform:uppercase;">FieldRoute</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:34px;">
+            <span style="font-size:15px;color:#b3ab97;">How it works</span>
+            <span style="font-size:15px;color:#b3ab97;">Features</span>
+            <span style="background:#d3e63a;color:#16140f;font-weight:700;font-size:14px;padding:10px 18px;border-radius:2px;text-transform:uppercase;letter-spacing:.5px;">Join waitlist</span>
+          </div>
+        </div>
+
+        <!-- hero -->
+        <div style="display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 64px 80px;">
+          <div>
+            <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d3e63a;margin-bottom:20px;">Weather-aware crew routing</div>
+            <h1 style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:62px;line-height:.98;letter-spacing:.5px;text-transform:uppercase;margin:0 0 22px;text-wrap:balance;">The weather runs your schedule.<br><span style="color:#d3e63a;">Now you run the weather.</span></h1>
+            <p style="font-size:19px;line-height:1.5;color:#cfc7b4;margin:0 0 32px;max-width:480px;">FieldRoute tells your court &amp; field crews where to go each morning — based on live weather, surface conditions, and where every team already is. Built for the people surfacing courts and laying athletic fields.</p>
+
+            <sc-if value="{{ notDoneA }}" hint-placeholder-val="{{ true }}">
+              <form onSubmit="{{ submitA }}" style="display:flex;gap:10px;max-width:480px;">
+                <input type="email" required placeholder="you@company.com" value="{{ emailA }}" onChange="{{ onEmailA }}" style="flex:1;background:#221f17;border:1px solid #3a3527;border-radius:2px;color:#f4efe3;font-family:Barlow, sans-serif;font-size:16px;padding:15px 16px;outline:none;" />
+                <button type="submit" style="background:#d3e63a;color:#16140f;border:none;font-family:Barlow, sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.5px;padding:0 26px;border-radius:2px;cursor:pointer;white-space:nowrap;">Join the waitlist</button>
+              </form>
+            </sc-if>
+            <sc-if value="{{ doneA }}" hint-placeholder-val="{{ false }}">
+              <div style="max-width:480px;background:#221f17;border:1px solid #d3e63a;border-radius:2px;padding:18px 20px;display:flex;align-items:center;gap:12px;">
+                <div style="width:22px;height:22px;background:#d3e63a;border-radius:50%;flex:none;"></div>
+                <span style="font-size:16px;color:#f4efe3;">You're on the list. We email founding contractors first.</span>
+              </div>
+            </sc-if>
+            <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#8a8470;margin-top:16px;">Early access · No spam · Built with contractors</div>
+          </div>
+
+          <!-- hero image placeholder -->
+          <div style="aspect-ratio:4/5;border-radius:3px;border:1px solid #3a3527;background:repeating-linear-gradient(135deg,#211e16,#211e16 16px,#262219 16px,#262219 32px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;">
+            <div style="width:46px;height:46px;border:2px solid #4a4534;border-radius:50%;"></div>
+            <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#7c765f;text-align:center;max-width:200px;">[ photo — crew surfacing a tennis / pickleball court ]</span>
+          </div>
+        </div>
+
+        <!-- surfaces strip -->
+        <div style="background:#0f0d09;border-top:1px solid #2c2920;border-bottom:1px solid #2c2920;padding:20px 64px;display:flex;gap:14px 30px;align-items:center;justify-content:center;flex-wrap:wrap;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#8a8470;">
+          <span style="color:#d3e63a;">Tennis</span>
+          <span>·</span><span>Pickleball</span>
+          <span>·</span><span>Basketball</span>
+          <span>·</span><span>Multi-sport courts</span>
+          <span>·</span><span>Athletic fields</span>
+          <span>·</span><span>Running tracks</span>
+        </div>
+
+        <!-- proof band -->
+        <sc-if value="{{ showProof }}" hint-placeholder-val="{{ true }}">
+        <div style="background:#0f0d09;padding:48px 64px;border-bottom:1px solid #2c2920;">
+          <p style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:24px;text-transform:uppercase;letter-spacing:.5px;color:#cfc7b4;margin:0 0 28px;text-align:center;">Built with the contractors who lose days to a bad weather call</p>
+          <div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;">
+            <div style="border:1px solid #2c2920;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#6a6452;">[ partner ]</div>
+            <div style="border:1px solid #2c2920;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#6a6452;">[ partner ]</div>
+            <div style="border:1px solid #2c2920;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#6a6452;">[ partner ]</div>
+            <div style="border:1px solid #2c2920;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#6a6452;">[ partner ]</div>
+          </div>
+          <sc-if value="{{ showQuote }}" hint-placeholder-val="{{ true }}">
+          <div style="max-width:760px;margin:36px auto 0;text-align:center;">
+            <p style="font-family:Saira Condensed, sans-serif;font-weight:600;font-size:26px;line-height:1.2;color:#f4efe3;margin:0 0 14px;">“We sent a crew an hour out only to turn around at the gate. This pays for itself in a week.”</p>
+            <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#d3e63a;">OPS MANAGER · [ company placeholder ]</span>
+          </div>
+          </sc-if>
+        </div>
+        </sc-if>
+
+        <!-- how it works -->
+        <div style="padding:80px 64px;">
+          <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d3e63a;margin-bottom:14px;">How it works</div>
+          <h2 style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:42px;text-transform:uppercase;letter-spacing:.5px;margin:0 0 48px;">Three steps to a better morning call</h2>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;">
+            <div style="background:#211e16;border:1px solid #2f2b20;border-radius:3px;padding:32px;">
+              <div style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:46px;color:#d3e63a;line-height:1;margin-bottom:18px;">01</div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:24px;text-transform:uppercase;margin:0 0 10px;">Map your crews &amp; jobs</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Connect your schedule. We track where every crew is and what's booked.</p>
+            </div>
+            <div style="background:#211e16;border:1px solid #2f2b20;border-radius:3px;padding:32px;">
+              <div style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:46px;color:#d3e63a;line-height:1;margin-bottom:18px;">02</div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:24px;text-transform:uppercase;margin:0 0 10px;">Layer live conditions</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Hyperlocal radar, rain totals, wind, surface temp, and dry-out time for each site.</p>
+            </div>
+            <div style="background:#211e16;border:1px solid #2f2b20;border-radius:3px;padding:32px;">
+              <div style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:46px;color:#d3e63a;line-height:1;margin-bottom:18px;">03</div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:24px;text-transform:uppercase;margin:0 0 10px;">Get the morning call</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Open the app and see who to send where — and which jobs to push a day.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- features -->
+        <div style="padding:0 64px 80px;">
+          <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#d3e63a;margin-bottom:14px;">Built for the field</div>
+          <h2 style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:42px;text-transform:uppercase;letter-spacing:.5px;margin:0 0 40px;">What's in the app</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#2f2b20;border:1px solid #2f2b20;border-radius:3px;overflow:hidden;">
+            <div style="background:#16140f;padding:34px;">
+              <div style="width:14px;height:14px;background:#d3e63a;margin-bottom:16px;"></div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:23px;text-transform:uppercase;margin:0 0 8px;">Crew-aware dispatch</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Knows where teams start the day and minimizes windshield time between jobs.</p>
+            </div>
+            <div style="background:#16140f;padding:34px;">
+              <div style="width:14px;height:14px;background:#d3e63a;margin-bottom:16px;"></div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:23px;text-transform:uppercase;margin:0 0 8px;">Surface dry-out modeling</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Know when an acrylic court surface or field is ready to coat or stripe after rain — not just when it stopped.</p>
+            </div>
+            <div style="background:#16140f;padding:34px;">
+              <div style="width:14px;height:14px;background:#d3e63a;margin-bottom:16px;"></div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:23px;text-transform:uppercase;margin:0 0 8px;">Hyperlocal forecasts</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Conditions site-by-site, not city-by-city — the difference between a wasted trip and a productive one.</p>
+            </div>
+            <div style="background:#16140f;padding:34px;">
+              <div style="width:14px;height:14px;background:#d3e63a;margin-bottom:16px;"></div>
+              <h3 style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:23px;text-transform:uppercase;margin:0 0 8px;">Push &amp; reshuffle alerts</h3>
+              <p style="font-size:16px;line-height:1.5;color:#b3ab97;margin:0;">Conditions change midday? You get a heads-up and a new plan before the crew's stuck.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- closing cta -->
+        <div style="background:#d3e63a;color:#16140f;padding:72px 64px;text-align:center;">
+          <h2 style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:48px;text-transform:uppercase;letter-spacing:.5px;margin:0 0 14px;">Get on the waitlist</h2>
+          <p style="font-size:18px;color:#3a3007;margin:0 0 30px;">Founding-contractor access. We're onboarding crews region by region.</p>
+          <sc-if value="{{ notDoneA }}" hint-placeholder-val="{{ true }}">
+            <form onSubmit="{{ submitA }}" style="display:flex;gap:10px;max-width:480px;margin:0 auto;">
+              <input type="email" required placeholder="you@company.com" value="{{ emailA }}" onChange="{{ onEmailA }}" style="flex:1;background:#16140f;border:1px solid #16140f;border-radius:2px;color:#f4efe3;font-family:Barlow, sans-serif;font-size:16px;padding:15px 16px;outline:none;" />
+              <button type="submit" style="background:#16140f;color:#d3e63a;border:none;font-family:Barlow, sans-serif;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.5px;padding:0 26px;border-radius:2px;cursor:pointer;white-space:nowrap;">Join</button>
+            </form>
+          </sc-if>
+          <sc-if value="{{ doneA }}" hint-placeholder-val="{{ false }}">
+            <div style="font-family:Saira Condensed, sans-serif;font-weight:700;font-size:24px;text-transform:uppercase;">You're on the list — talk soon.</div>
+          </sc-if>
+        </div>
+
+        <!-- footer -->
+        <div style="padding:34px 64px;display:flex;align-items:center;justify-content:space-between;">
+          <span style="font-family:Saira Condensed, sans-serif;font-weight:800;font-size:18px;text-transform:uppercase;">FieldRoute</span>
+          <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#6a6452;">hello@fieldroute.app · © 2026</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ================= DIRECTION B ================= -->
+    <div style="flex:none;width:1180px;display:flex;flex-direction:column;gap:14px;">
+      <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6f6a5d;">Direction B — Earthy Field</div>
+
+      <div style="background:#efe9db;border-radius:3px;box-shadow:0 2px 14px rgba(0,0,0,.12);overflow:hidden;font-family:Barlow, sans-serif;color:#29241a;">
+
+        <!-- nav -->
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:22px 64px;border-bottom:1px solid #ddd4c0;">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <div style="width:30px;height:30px;background:#bb5236;clip-path:polygon(0 0,100% 0,100% 70%,50% 100%,0 70%);"></div>
+            <span style="font-family:Archivo, sans-serif;font-weight:800;font-size:21px;letter-spacing:-.5px;">FieldRoute</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:34px;">
+            <span style="font-size:15px;color:#6f6757;">How it works</span>
+            <span style="font-size:15px;color:#6f6757;">Features</span>
+            <span style="background:#bb5236;color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:2px;">Join waitlist</span>
+          </div>
+        </div>
+
+        <!-- hero (centered) -->
+        <div style="padding:80px 64px 56px;text-align:center;">
+          <div style="display:inline-block;font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#bb5236;background:#f6efe1;border:1px solid #ddd4c0;border-radius:40px;padding:7px 16px;margin-bottom:26px;">Weather-aware crew routing</div>
+          <h1 style="font-family:Archivo, sans-serif;font-weight:900;font-size:58px;line-height:1.02;letter-spacing:-1.5px;margin:0 auto 22px;max-width:820px;text-wrap:balance;">Send the right crew to the right job, before the weather decides for you.</h1>
+          <p style="font-size:19px;line-height:1.55;color:#5c5446;margin:0 auto 34px;max-width:600px;">FieldRoute tells your court &amp; field crews where to go each morning — based on live weather, ground conditions, and where every team already is.</p>
+
+          <sc-if value="{{ notDoneB }}" hint-placeholder-val="{{ true }}">
+            <form onSubmit="{{ submitB }}" style="display:flex;gap:10px;max-width:460px;margin:0 auto;">
+              <input type="email" required placeholder="you@company.com" value="{{ emailB }}" onChange="{{ onEmailB }}" style="flex:1;background:#fff;border:1px solid #cfc4ab;border-radius:2px;color:#29241a;font-family:Barlow, sans-serif;font-size:16px;padding:15px 16px;outline:none;" />
+              <button type="submit" style="background:#bb5236;color:#fff;border:none;font-family:Barlow, sans-serif;font-weight:700;font-size:15px;padding:0 26px;border-radius:2px;cursor:pointer;white-space:nowrap;">Join the waitlist</button>
+            </form>
+          </sc-if>
+          <sc-if value="{{ doneB }}" hint-placeholder-val="{{ false }}">
+            <div style="max-width:460px;margin:0 auto;background:#fff;border:1px solid #4f7a3f;border-radius:2px;padding:18px 20px;display:flex;align-items:center;justify-content:center;gap:12px;">
+              <div style="width:22px;height:22px;background:#4f7a3f;border-radius:50%;flex:none;"></div>
+              <span style="font-size:16px;">You're on the list. We email founding contractors first.</span>
+            </div>
+          </sc-if>
+          <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#8a7f68;margin-top:16px;">Early access · No spam · Built with contractors</div>
+        </div>
+
+        <!-- hero image strip -->
+        <div style="padding:0 64px 72px;">
+          <div style="height:300px;border-radius:3px;border:1px dashed #c9bfa6;background:repeating-linear-gradient(135deg,#e7e0cf,#e7e0cf 16px,#ece5d4 16px,#ece5d4 32px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;">
+            <div style="width:46px;height:46px;border:2px solid #c2b696;border-radius:50%;"></div>
+            <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#8a7f68;text-align:center;">[ photo — app + crew map / weather radar over a job site ]</span>
+          </div>
+        </div>
+
+        <!-- proof band -->
+        <sc-if value="{{ showProof }}" hint-placeholder-val="{{ true }}">
+        <div style="background:#e3dcc9;padding:52px 64px;">
+          <p style="font-family:Archivo, sans-serif;font-weight:700;font-size:22px;letter-spacing:-.5px;color:#5c5446;margin:0 0 28px;text-align:center;">Built with the contractors who lose days to a bad weather call</p>
+          <div style="display:flex;gap:18px;justify-content:center;flex-wrap:wrap;">
+            <div style="border:1px solid #cfc4ab;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#9a8e74;background:#efe9db;">[ partner ]</div>
+            <div style="border:1px solid #cfc4ab;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#9a8e74;background:#efe9db;">[ partner ]</div>
+            <div style="border:1px solid #cfc4ab;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#9a8e74;background:#efe9db;">[ partner ]</div>
+            <div style="border:1px solid #cfc4ab;border-radius:2px;padding:14px 30px;font-family:Spline Sans Mono, monospace;font-size:13px;letter-spacing:1px;color:#9a8e74;background:#efe9db;">[ partner ]</div>
+          </div>
+          <sc-if value="{{ showQuote }}" hint-placeholder-val="{{ true }}">
+          <div style="max-width:760px;margin:36px auto 0;text-align:center;">
+            <p style="font-family:Archivo, sans-serif;font-weight:700;font-size:25px;line-height:1.25;letter-spacing:-.5px;color:#29241a;margin:0 0 14px;">“We sent a crew an hour out only to turn around at the gate. This pays for itself in a week.”</p>
+            <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#bb5236;">OPS MANAGER · [ company placeholder ]</span>
+          </div>
+          </sc-if>
+        </div>
+        </sc-if>
+
+        <!-- how it works -->
+        <div style="padding:80px 64px;">
+          <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#bb5236;margin-bottom:14px;text-align:center;">How it works</div>
+          <h2 style="font-family:Archivo, sans-serif;font-weight:800;font-size:40px;letter-spacing:-1px;margin:0 0 48px;text-align:center;">Three steps to a better morning call</h2>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;">
+              <div style="font-family:Archivo, sans-serif;font-weight:900;font-size:42px;color:#bb5236;line-height:1;margin-bottom:18px;letter-spacing:-1px;">01</div>
+              <h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:22px;letter-spacing:-.5px;margin:0 0 10px;">Map your crews &amp; jobs</h3>
+              <p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Connect your schedule. We track where every crew is and what's booked.</p>
+            </div>
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;">
+              <div style="font-family:Archivo, sans-serif;font-weight:900;font-size:42px;color:#4f7a3f;line-height:1;margin-bottom:18px;letter-spacing:-1px;">02</div>
+              <h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:22px;letter-spacing:-.5px;margin:0 0 10px;">Layer live conditions</h3>
+              <p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Hyperlocal radar, rain totals, wind, surface temp, and dry-out time for each site.</p>
+            </div>
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;">
+              <div style="font-family:Archivo, sans-serif;font-weight:900;font-size:42px;color:#5e87a6;line-height:1;margin-bottom:18px;letter-spacing:-1px;">03</div>
+              <h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:22px;letter-spacing:-.5px;margin:0 0 10px;">Get the morning call</h3>
+              <p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Open the app and see who to send where — and which jobs to push a day.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- features -->
+        <div style="padding:0 64px 80px;">
+          <div style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#bb5236;margin-bottom:14px;">Built for the field</div>
+          <h2 style="font-family:Archivo, sans-serif;font-weight:800;font-size:40px;letter-spacing:-1px;margin:0 0 40px;">What's in the app</h2>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;display:flex;gap:18px;">
+              <div style="width:38px;height:38px;flex:none;background:#bb5236;border-radius:3px;"></div>
+              <div><h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:21px;letter-spacing:-.5px;margin:0 0 8px;">Crew-aware dispatch</h3><p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Knows where teams start the day and minimizes windshield time between jobs.</p></div>
+            </div>
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;display:flex;gap:18px;">
+              <div style="width:38px;height:38px;flex:none;background:#4f7a3f;border-radius:3px;"></div>
+              <div><h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:21px;letter-spacing:-.5px;margin:0 0 8px;">Surface dry-out modeling</h3><p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Know when a court or field is actually workable after rain — not just when it stopped.</p></div>
+            </div>
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;display:flex;gap:18px;">
+              <div style="width:38px;height:38px;flex:none;background:#5e87a6;border-radius:3px;"></div>
+              <div><h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:21px;letter-spacing:-.5px;margin:0 0 8px;">Hyperlocal forecasts</h3><p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Conditions site-by-site, not city-by-city — the difference between a wasted trip and a productive one.</p></div>
+            </div>
+            <div style="background:#fbf8f0;border:1px solid #e2d9c5;border-radius:4px;padding:32px;display:flex;gap:18px;">
+              <div style="width:38px;height:38px;flex:none;background:#bb5236;border-radius:3px;"></div>
+              <div><h3 style="font-family:Archivo, sans-serif;font-weight:700;font-size:21px;letter-spacing:-.5px;margin:0 0 8px;">Push &amp; reshuffle alerts</h3><p style="font-size:16px;line-height:1.5;color:#6f6757;margin:0;">Conditions change midday? You get a heads-up and a new plan before the crew's stuck.</p></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- closing cta -->
+        <div style="background:#bb5236;color:#fff;padding:72px 64px;text-align:center;">
+          <h2 style="font-family:Archivo, sans-serif;font-weight:900;font-size:46px;letter-spacing:-1px;margin:0 0 14px;">Get on the waitlist</h2>
+          <p style="font-size:18px;color:#f5ddd4;margin:0 0 30px;">Founding-contractor access. We're onboarding crews region by region.</p>
+          <sc-if value="{{ notDoneB }}" hint-placeholder-val="{{ true }}">
+            <form onSubmit="{{ submitB }}" style="display:flex;gap:10px;max-width:460px;margin:0 auto;">
+              <input type="email" required placeholder="you@company.com" value="{{ emailB }}" onChange="{{ onEmailB }}" style="flex:1;background:#fff;border:1px solid #fff;border-radius:2px;color:#29241a;font-family:Barlow, sans-serif;font-size:16px;padding:15px 16px;outline:none;" />
+              <button type="submit" style="background:#29241a;color:#fff;border:none;font-family:Barlow, sans-serif;font-weight:700;font-size:15px;padding:0 26px;border-radius:2px;cursor:pointer;white-space:nowrap;">Join</button>
+            </form>
+          </sc-if>
+          <sc-if value="{{ doneB }}" hint-placeholder-val="{{ false }}">
+            <div style="font-family:Archivo, sans-serif;font-weight:800;font-size:24px;letter-spacing:-.5px;">You're on the list — talk soon.</div>
+          </sc-if>
+        </div>
+
+        <!-- footer -->
+        <div style="padding:34px 64px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ddd4c0;">
+          <span style="font-family:Archivo, sans-serif;font-weight:800;font-size:18px;letter-spacing:-.5px;">FieldRoute</span>
+          <span style="font-family:Spline Sans Mono, monospace;font-size:12px;letter-spacing:1px;color:#9a8e74;">hello@fieldroute.app · © 2026</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;showProof&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;showQuote&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+class Component extends DCLogic {
+  state = { emailA: '', emailB: '', doneA: false, doneB: false };
+  renderVals() {
+    return {
+      emailA: this.state.emailA,
+      emailB: this.state.emailB,
+      doneA: this.state.doneA,
+      doneB: this.state.doneB,
+      notDoneA: !this.state.doneA,
+      notDoneB: !this.state.doneB,
+      onEmailA: (e) => this.setState({ emailA: e.target.value }),
+      onEmailB: (e) => this.setState({ emailB: e.target.value }),
+      submitA: (e) => { e.preventDefault(); if (this.state.emailA.trim()) this.setState({ doneA: true }); },
+      submitB: (e) => { e.preventDefault(); if (this.state.emailB.trim()) this.setState({ doneB: true }); },
+      showProof: this.props.showProof ?? true,
+      showQuote: this.props.showQuote ?? true,
+    };
+  }
+}
+</script>
+</body>
+</html>

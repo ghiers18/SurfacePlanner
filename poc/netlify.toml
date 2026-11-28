@@ -1,0 +1,22 @@
+[build]
+  command = "pnpm build:static"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[dev]
+  framework = "#custom"
+  command = "pnpm dev"
+  targetPort = 3007
+  port = 8888
+
+# Single-page app: serve the prerendered index for any unknown path.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

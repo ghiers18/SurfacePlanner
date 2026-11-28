@@ -1,0 +1,20 @@
+/node_modules
+/dist
+/dist-ssr
+*.local
+*.tsbuildinfo
+.DS_Store
+
+# secrets and local state (WEATHERAPI_KEY lives in .env)
+.env
+.netlify/
+
+# outreach: real config and lead/contact data stay out of git
+/outreach/config.json
+/outreach/data/*.csv
+!/outreach/data/*.example.csv
+/outreach/data/.lock
+/outreach/out/
+
+# GeoNames download cache (scripts/build-zip-data.mjs input)
+.cache/

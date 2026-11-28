@@ -1,0 +1,18 @@
+# SurfacePlanner
+
+> Weather-smart job planning for court & field surfacing contractors. SurfacePlanner plans each day around live weather, surface dry-out modeling, and where every crew already is, so crews stop driving to jobs that aren't ready. Built for the people surfacing tennis, pickleball, basketball, and multi-sport courts, athletic fields, and running tracks.
+
+## Pages
+
+- [Home / Waitlist](https://surfaceplanner.app/): Product overview, how it works, features, and the early-access waitlist.
+- [Can I coat my court today? (free tool)](https://surfaceplanner.app/can-i-coat-my-court-today): Enter a US ZIP code for a best-guess read on whether it's dry and warm enough to apply acrylic court coating, when the surface should be dry after rain, and the next workable window over the next few days.
+- [How long after rain can you coat a tennis court?](https://surfaceplanner.app/guides/how-long-after-rain-to-coat-a-tennis-court): Guide to tennis court drying time and the temperature, dew point and rain limits acrylic court coatings need, with a worked example.
+
+## Key facts
+
+- Product: SurfacePlanner, weather-smart job planning (currently early-access / waitlist).
+- For: court & field surfacing contractors and crews (tennis, pickleball, basketball, multi-sport courts, athletic fields, running tracks).
+- What it does: a morning plan based on hyperlocal forecasts, surface dry-out / readiness-to-coat time, and current crew locations: which jobs to run, which to push a day, and which crew to send where; pushes reshuffle alerts when conditions change midday.
+- The problem it solves: outdoor surfacing work (acrylic coating, striping, laying fields) is weather-dependent; bad weather calls waste crew trips and lose days.
+- How it works: (1) connect your schedule so it tracks crews and jobs, (2) layer live conditions per site, (3) open the app each morning to see which jobs to run, which to push, and who to send where.
+- Contact: hello@surfaceplanner.app
